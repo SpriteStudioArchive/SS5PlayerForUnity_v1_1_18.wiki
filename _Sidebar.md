@@ -1,7 +1,6 @@
 ### はじめに
 - [ライセンス](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_1_18/blob/master/LICENSE)
 - [SSPlayer for Unity との違い](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_1_18/wiki#different-SSPU)
-- [v1.1からv1.2への移行マニュアル](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_1_18/wiki/v1.1--%E3%81%8B%E3%82%89--v1.2-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 - [v1.0からv1.1への移行マニュアル](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_1_18/wiki/v1.0--%E3%81%8B%E3%82%89--v1.1-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 - [実験機能について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_1_18/wiki/about_experimental_feature)
 
