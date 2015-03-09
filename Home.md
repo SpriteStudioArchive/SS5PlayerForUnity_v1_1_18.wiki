@@ -6,11 +6,11 @@
 
 ==============================================================================
 
-## （重要）SpriteStudioArchiveとは
-SpriteStudioArchiveはGithubで公開されているSpriteStudioSDKに関連する旧バージョンのドキュメントを参照するためのアーカイブアカウントです。
-このwikiにかれてる情報は旧バージョンの内容となります。
-最新情報は[SpriteStudioSDK](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki)を参照してください。
-
+## （重要）SpriteStudioArchiveとは  
+SpriteStudioArchiveはGithubで公開されているSpriteStudioSDKに関連する  
+旧バージョンのドキュメントを参照するためのアーカイブアカウントです。  
+このwikiにかれてる情報は旧バージョンの内容となります。  
+最新情報は[SpriteStudioSDK](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki)を参照してください。  
 
 ## はじめに
 
